@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#142B4A">
+    <meta name="theme-color" content="#FFFFFF">
 
     <title>Yusuf Nur Cahyo | Web Developer</title>
-    <meta name="description" content="Portfolio Yusuf Nur Cahyo, pelajar PPLG yang sedang berkembang sebagai web developer.">
+    <meta name="description" content="Portfolio Yusuf Nur Cahyo, pelajar PPLG yang berkembang sebagai web developer.">
 
-    <!-- Aktifkan style animasi hanya jika JavaScript berjalan -->
+    <!-- Style animasi aktif hanya jika JavaScript berjalan -->
     <script>document.documentElement.classList.add('js');</script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,6 +19,26 @@
 </head>
 
 <body>
+
+    <!-- Kumpulan ikon (dipakai ulang lewat <use>) -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+        <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+        <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+        <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+        <symbol id="i-arrow-right" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
+        <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></symbol>
+        <symbol id="i-arrow-up" viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></symbol>
+        <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+        <symbol id="i-html" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></symbol>
+        <symbol id="i-css" viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></symbol>
+        <symbol id="i-js" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></symbol>
+        <symbol id="i-php" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></symbol>
+        <symbol id="i-laravel" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></symbol>
+        <symbol id="i-python" viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></symbol>
+        <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></symbol>
+        <symbol id="i-branch" viewBox="0 0 24 24"><line x1="6" y1="3" x2="6" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></symbol>
+    </svg>
 
     <!-- NAVBAR -->
     <header class="header" id="header">
@@ -39,6 +59,7 @@
                 <li><a href="#contact" class="nav-link contact-link">Contact</a></li>
             </ul>
         </nav>
+        <div class="scroll-progress" id="progress" aria-hidden="true"></div>
     </header>
 
     <main>
@@ -48,52 +69,61 @@
             <div class="container hero-grid">
 
                 <div class="hero-text">
-                    <p class="availability">
-                        <span class="status-dot" aria-hidden="true"></span>
-                        Available for opportunities
-                    </p>
+                    <p class="hero-greeting hero-anim" style="--d:0">HELLO, I'M</p>
 
-                    <h1>Yusuf Nur Cahyo</h1>
+                    <h1 class="hero-anim" style="--d:1">Yusuf Nur Cahyo</h1>
 
-                    <p class="hero-role">
+                    <h2 class="hero-title hero-anim" style="--d:2">Web Developer</h2>
+
+                    <p class="hero-role hero-anim" style="--d:3">
                         <span class="role-static">Saya seorang</span>
                         <span class="typing-text" aria-live="off"></span><span class="cursor" aria-hidden="true">|</span>
                     </p>
 
-                    <p class="hero-description">
-                        Saya seorang pelajar yang memiliki ketertarikan
-                        dalam dunia teknologi dan pengembangan website.
-                        Saya terus belajar, berkembang, dan membangun
-                        sesuatu melalui kode.
+                    <p class="hero-description hero-anim" style="--d:4">
+                        I'm a passionate developer who enjoys building modern,
+                        functional, and user-friendly websites.
                     </p>
 
-                    <div class="hero-buttons">
-                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <div class="hero-buttons hero-anim" style="--d:5">
+                        <a href="#projects" class="btn btn-primary">
+                            Explore My Work
+                            <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+                        </a>
                         <a href="#contact" class="btn btn-outline">Contact Me</a>
                     </div>
 
-                    <div class="social-links">
-                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
-                        <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <div class="social-links hero-anim" style="--d:6">
+                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                            <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+                        </a>
+                        <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                            <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
+                        </a>
+                        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+                            <svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg>
+                        </a>
                     </div>
                 </div>
 
                 <div class="hero-visual">
-                    <div class="code-card" aria-hidden="true">
-                        <div class="code-bar">
-                            <span></span><span></span><span></span>
-                            <p>developer.js</p>
+                    <div class="portrait">
+                        <span class="portrait-shape" aria-hidden="true"></span>
+
+                        <div class="photo-frame">
+                            <span class="photo-initials" aria-hidden="true">YN</span>
+                            <!--
+                                FOTO PROFIL (foto asli Anda, bukan foto AI):
+                                Simpan di assets/foto-profil.jpg, rasio 4:5 (contoh 800x1000 px).
+                                Jika file belum ada, inisial "YN" tampil sebagai pengganti.
+                            -->
+                            <img src="assets/foto-profil.jpg" alt="Foto Yusuf Nur Cahyo" width="800" height="1000" fetchpriority="high" onerror="this.remove()">
                         </div>
 
-                        <pre class="code-body"><code><span class="k">const</span> developer = {
-  name: <span class="s">"Yusuf Nur Cahyo"</span>,
-  role: <span class="s">"Web Developer"</span>,
-  learning: <span class="s">"Everyday"</span>,
-  passion: <span class="s">"Technology"</span>
-};
-
-<span class="k">console</span>.log(developer);
-<span class="c">// Building the future.</span></code></pre>
+                        <p class="availability">
+                            <span class="status-dot" aria-hidden="true"></span>
+                            Available for opportunities
+                        </p>
                     </div>
                 </div>
 
@@ -101,7 +131,7 @@
         </section>
 
         <!-- ABOUT -->
-        <section class="section section-alt" id="about">
+        <section class="section" id="about">
             <div class="container">
 
                 <div class="section-heading reveal">
@@ -111,19 +141,7 @@
 
                 <div class="about-grid">
 
-                    <div class="about-photo reveal">
-                        <div class="photo-frame">
-                            <span class="photo-initials" aria-hidden="true">YN</span>
-                            <!--
-                                FOTO PROFIL:
-                                Simpan foto Anda di assets/foto-profil.jpg (rasio 4:5 paling cocok).
-                                Jika file belum ada, inisial "YN" akan tampil sebagai pengganti.
-                            -->
-                            <img src="assets/foto-profil.jpg" alt="Foto Yusuf Nur Cahyo" loading="lazy" onerror="this.remove()">
-                        </div>
-                    </div>
-
-                    <div class="about-content reveal">
+                    <div class="about-content reveal" data-anim="left">
                         <h3>Passionate About Technology &amp; Development</h3>
 
                         <p>
@@ -140,6 +158,21 @@
                             kesempatan untuk belajar dan menjadi lebih baik.
                         </p>
 
+                        <blockquote class="about-goal">
+                            Saya seorang pelajar yang memiliki ketertarikan
+                            dalam dunia teknologi dan pengembangan website.
+                            Saya terus belajar, berkembang, dan membangun
+                            sesuatu melalui kode.
+                        </blockquote>
+
+                        <ul class="interest-tags" aria-label="Minat">
+                            <li>Web Development</li>
+                            <li>Programming</li>
+                            <li>Technology</li>
+                        </ul>
+                    </div>
+
+                    <aside class="about-panel reveal" data-anim="right">
                         <dl class="about-info">
                             <div>
                                 <dt>Name</dt>
@@ -159,15 +192,18 @@
                             </div>
                         </dl>
 
-                        <a href="assets/cv.pdf" class="btn btn-primary" download>Download CV</a>
-                    </div>
+                        <a href="assets/cv.pdf" class="btn btn-primary" download>
+                            Download CV
+                            <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+                        </a>
+                    </aside>
 
                 </div>
             </div>
         </section>
 
         <!-- SKILLS -->
-        <section class="section" id="skills">
+        <section class="section section-soft" id="skills">
             <div class="container">
 
                 <div class="section-heading reveal">
@@ -175,32 +211,62 @@
                     <p>Teknologi yang sedang saya pelajari dan kembangkan.</p>
                 </div>
 
-                <div class="skills-grid">
+                <div class="skills-grid" data-stagger>
 
-                    <article class="skill-group reveal">
-                        <h3>Frontend</h3>
-                        <ul>
-                            <li><strong>HTML</strong><span>Struktur website</span></li>
-                            <li><strong>CSS</strong><span>Styling &amp; layout web</span></li>
-                            <li><strong>JavaScript</strong><span>Website interaktif</span></li>
-                        </ul>
+                    <article class="skill-card reveal" data-anim="zoom">
+                        <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-html"/></svg></span>
+                        <h3>HTML</h3>
+                        <p>Struktur website</p>
+                        <span class="skill-tag">Frontend</span>
                     </article>
 
-                    <article class="skill-group reveal">
-                        <h3>Backend &amp; Programming</h3>
-                        <ul>
-                            <li><strong>PHP</strong><span>Pemrograman sisi server</span></li>
-                            <li><strong>Laravel</strong><span>Framework PHP</span></li>
-                            <li><strong>Python</strong><span>Programming &amp; logika</span></li>
-                        </ul>
+                    <article class="skill-card reveal" data-anim="zoom">
+                        <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-css"/></svg></span>
+                        <h3>CSS</h3>
+                        <p>Styling &amp; layout web</p>
+                        <span class="skill-tag">Frontend</span>
                     </article>
 
-                    <article class="skill-group reveal">
-                        <h3>Database &amp; Tools</h3>
-                        <ul>
-                            <li><strong>MySQL</strong><span>Manajemen database</span></li>
-                            <li><strong>Git &amp; GitHub</strong><span>Version control &amp; kolaborasi</span></li>
-                        </ul>
+                    <article class="skill-card reveal" data-anim="zoom">
+                        <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-js"/></svg></span>
+                        <h3>JavaScript</h3>
+                        <p>Website interaktif</p>
+                        <span class="skill-tag">Frontend</span>
+                    </article>
+
+                    <article class="skill-card reveal" data-anim="zoom">
+                        <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-php"/></svg></span>
+                        <h3>PHP</h3>
+                        <p>Pemrograman sisi server</p>
+                        <span class="skill-tag">Backend</span>
+                    </article>
+
+                    <article class="skill-card reveal" data-anim="zoom">
+                        <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-laravel"/></svg></span>
+                        <h3>Laravel</h3>
+                        <p>Framework PHP</p>
+                        <span class="skill-tag">Backend</span>
+                    </article>
+
+                    <article class="skill-card reveal" data-anim="zoom">
+                        <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-python"/></svg></span>
+                        <h3>Python</h3>
+                        <p>Programming &amp; logika</p>
+                        <span class="skill-tag">Programming</span>
+                    </article>
+
+                    <article class="skill-card reveal" data-anim="zoom">
+                        <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-db"/></svg></span>
+                        <h3>MySQL</h3>
+                        <p>Manajemen database</p>
+                        <span class="skill-tag">Database</span>
+                    </article>
+
+                    <article class="skill-card reveal" data-anim="zoom">
+                        <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-branch"/></svg></span>
+                        <h3>GitHub</h3>
+                        <p>Version control &amp; kolaborasi</p>
+                        <span class="skill-tag">Tools</span>
                     </article>
 
                 </div>
@@ -208,7 +274,7 @@
         </section>
 
         <!-- PROJECTS -->
-        <section class="section section-alt" id="projects">
+        <section class="section" id="projects">
             <div class="container">
 
                 <div class="section-heading reveal">
@@ -216,32 +282,32 @@
                     <p>Beberapa proyek yang pernah saya kerjakan dan kembangkan.</p>
                 </div>
 
-                <div class="projects-grid">
+                <!--
+                    SCREENSHOT PROJECT:
+                    Simpan screenshot asli di folder assets/projects/ dengan nama:
+                      mystery-detective.png, number-escape-3d.png, skyticket.png
+                    (rasio 16:10 paling cocok). Selama file belum ada, panel nama project tampil sebagai pengganti.
 
-                    <!--
-                        GAMBAR PROJECT:
-                        Tambahkan screenshot di dalam .project-preview, contoh:
-                        <img src="assets/mystery-detective.png" alt="Tampilan Mystery Detective" loading="lazy">
-                        Teks pengganti akan otomatis disembunyikan.
-
-                        LIVE DEMO:
-                        Ganti tombol Live Demo yang nonaktif dengan:
-                        <a href="URL-DEMO" class="btn btn-outline btn-sm" target="_blank" rel="noopener noreferrer">Live Demo</a>
-                    -->
+                    LIVE DEMO:
+                    Ganti tombol Live Demo yang nonaktif dengan:
+                    <a href="URL-DEMO" class="btn btn-outline btn-sm" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                -->
+                <div class="projects-grid" data-stagger>
 
                     <article class="project-card reveal">
-                        <div class="project-preview tone-1">
-                            <div class="preview-label">
+                        <div class="project-preview">
+                            <div class="preview-fallback">
                                 <span>Game Development</span>
                                 <strong>Mystery Detective</strong>
                             </div>
+                            <img src="assets/projects/mystery-detective.png" alt="Tampilan game Mystery Detective" loading="lazy" onerror="this.remove()">
                         </div>
 
                         <div class="project-info">
-                            <div class="project-meta">
-                                <span>Python</span>
-                                <span>Pygame</span>
-                            </div>
+                            <ul class="project-meta" aria-label="Teknologi">
+                                <li>Python</li>
+                                <li>Pygame</li>
+                            </ul>
                             <h3>Mystery Detective</h3>
                             <p>
                                 Game investigasi misteri yang mengajak pemain
@@ -249,24 +315,28 @@
                             </p>
                             <div class="project-actions">
                                 <a class="btn btn-outline btn-sm is-disabled" aria-disabled="true" title="Link demo belum ditambahkan">Live Demo</a>
-                                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Source Code</a>
+                                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                    <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+                                    Source Code
+                                </a>
                             </div>
                         </div>
                     </article>
 
                     <article class="project-card reveal">
-                        <div class="project-preview tone-2">
-                            <div class="preview-label">
+                        <div class="project-preview">
+                            <div class="preview-fallback">
                                 <span>3D Game Development</span>
                                 <strong>Number Escape 3D</strong>
                             </div>
+                            <img src="assets/projects/number-escape-3d.png" alt="Tampilan game Number Escape 3D" loading="lazy" onerror="this.remove()">
                         </div>
 
                         <div class="project-info">
-                            <div class="project-meta">
-                                <span>Python</span>
-                                <span>Ursina</span>
-                            </div>
+                            <ul class="project-meta" aria-label="Teknologi">
+                                <li>Python</li>
+                                <li>Ursina</li>
+                            </ul>
                             <h3>Number Escape 3D</h3>
                             <p>
                                 Game petualangan 3D dengan konsep puzzle
@@ -274,24 +344,28 @@
                             </p>
                             <div class="project-actions">
                                 <a class="btn btn-outline btn-sm is-disabled" aria-disabled="true" title="Link demo belum ditambahkan">Live Demo</a>
-                                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Source Code</a>
+                                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                    <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+                                    Source Code
+                                </a>
                             </div>
                         </div>
                     </article>
 
                     <article class="project-card reveal">
-                        <div class="project-preview tone-3">
-                            <div class="preview-label">
+                        <div class="project-preview">
+                            <div class="preview-fallback">
                                 <span>Web Development</span>
                                 <strong>SkyTicket</strong>
                             </div>
+                            <img src="assets/projects/skyticket.png" alt="Tampilan aplikasi SkyTicket" loading="lazy" onerror="this.remove()">
                         </div>
 
                         <div class="project-info">
-                            <div class="project-meta">
-                                <span>PHP</span>
-                                <span>Laravel</span>
-                            </div>
+                            <ul class="project-meta" aria-label="Teknologi">
+                                <li>PHP</li>
+                                <li>Laravel</li>
+                            </ul>
                             <h3>SkyTicket</h3>
                             <p>
                                 Aplikasi pemesanan tiket pesawat berbasis web
@@ -299,7 +373,10 @@
                             </p>
                             <div class="project-actions">
                                 <a class="btn btn-outline btn-sm is-disabled" aria-disabled="true" title="Link demo belum ditambahkan">Live Demo</a>
-                                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Source Code</a>
+                                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                                    <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+                                    Source Code
+                                </a>
                             </div>
                         </div>
                     </article>
@@ -309,34 +386,49 @@
         </section>
 
         <!-- CONTACT -->
-        <section class="section" id="contact">
+        <section class="section section-soft" id="contact">
             <div class="container contact-grid">
 
-                <div class="contact-text reveal">
+                <div class="contact-text reveal" data-anim="left">
                     <h2>Let's Build Something Great</h2>
                     <p>
                         Saya terbuka untuk belajar, berkolaborasi,
                         dan mendapatkan pengalaman baru di dunia teknologi.
                     </p>
-                    <a href="mailto:emailkamu@example.com" class="btn btn-primary">Send Me an Email</a>
+                    <a href="mailto:emailkamu@example.com" class="btn btn-primary">
+                        Send Me an Email
+                        <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                    </a>
                 </div>
 
-                <ul class="contact-list reveal">
-                    <li>
-                        <span>Email</span>
-                        <a href="mailto:emailkamu@example.com">emailkamu@example.com</a>
+                <ul class="contact-list" data-stagger>
+                    <li class="reveal" data-anim="right">
+                        <a href="mailto:emailkamu@example.com">
+                            <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
+                            <span class="contact-label">Email<strong>emailkamu@example.com</strong></span>
+                            <svg class="icon contact-arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                        </a>
                     </li>
-                    <li>
-                        <span>GitHub</span>
-                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">github.com</a>
+                    <li class="reveal" data-anim="right">
+                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                            <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></span>
+                            <span class="contact-label">GitHub<strong>github.com</strong></span>
+                            <svg class="icon contact-arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                        </a>
                     </li>
-                    <li>
-                        <span>LinkedIn</span>
-                        <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">linkedin.com</a>
+                    <li class="reveal" data-anim="right">
+                        <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">
+                            <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></span>
+                            <span class="contact-label">LinkedIn<strong>linkedin.com</strong></span>
+                            <svg class="icon contact-arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                        </a>
                     </li>
-                    <li>
-                        <span>Instagram</span>
-                        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">instagram.com</a>
+                    <li class="reveal" data-anim="right">
+                        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">
+                            <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></span>
+                            <span class="contact-label">Instagram<strong>instagram.com</strong></span>
+                            <svg class="icon contact-arrow" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                        </a>
                     </li>
                 </ul>
 
@@ -355,6 +447,10 @@
             <p>&copy; <span id="year">2026</span> All Rights Reserved.</p>
         </div>
     </footer>
+
+    <button class="to-top" id="to-top" aria-label="Kembali ke atas">
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg>
+    </button>
 
     <script src="script.js"></script>
 </body>
