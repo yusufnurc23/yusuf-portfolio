@@ -114,10 +114,13 @@
                             <span class="photo-initials" aria-hidden="true">YN</span>
                             <!--
                                 FOTO PROFIL (foto asli Anda, bukan foto AI):
-                                Simpan di assets/foto-profil.jpg, rasio 4:5 (contoh 800x1000 px).
-                                Jika file belum ada, inisial "YN" tampil sebagai pengganti.
+                                Script otomatis mencoba beberapa lokasi dan nama file (lihat data-fallbacks).
+                                Paling mudah: simpan foto di folder yang sama dengan index.html
+                                dengan nama foto-yusuf-webp.jpeg. Jika semua gagal, inisial "YN" tampil.
                             -->
-                            <img src="foto-yusuf-webp.jpeg" alt="Foto Yusuf Nur Cahyo" width="800" height="1000" fetchpriority="high" onerror="this.remove()">
+                            <img src="foto-yusuf-webp.jpeg"
+                                 data-fallbacks="assets/foto-yusuf-webp.jpeg,foto-yusuf-webp.jpg,foto-yusuf-webp.png,foto-yusuf-webp.webp,assets/foto-profil.jpg,foto-profil.jpg"
+                                 alt="Foto Yusuf Nur Cahyo" width="800" height="1000" fetchpriority="high">
                         </div>
 
                         <p class="availability">
