@@ -45,13 +45,35 @@
         });
     }
 
-    /* ---------- Garis bawah navbar saat scroll ---------- */
+    /* ---------- Navbar, progress scroll, tombol ke atas ---------- */
     var header = document.getElementById("header");
+    var progress = document.getElementById("progress");
+    var toTop = document.getElementById("to-top");
+    var ticking = false;
+
     function onScroll() {
-        if (header) header.classList.toggle("scrolled", window.scrollY > 8);
+        var y = window.scrollY || document.documentElement.scrollTop;
+        var max = document.documentElement.scrollHeight - window.innerHeight;
+
+        if (header) header.classList.toggle("scrolled", y > 8);
+        if (progress && max > 0) progress.style.transform = "scaleX(" + Math.min(y / max, 1) + ")";
+        if (toTop) toTop.classList.toggle("show", y > 600);
+        ticking = false;
     }
-    window.addEventListener("scroll", onScroll, { passive: true });
+
+    window.addEventListener("scroll", function () {
+        if (!ticking) {
+            window.requestAnimationFrame(onScroll);
+            ticking = true;
+        }
+    }, { passive: true });
     onScroll();
+
+    if (toTop) {
+        toTop.addEventListener("click", function () {
+            window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+        });
+    }
 
     /* ---------- Menu aktif sesuai section ---------- */
     var navLinks = document.querySelectorAll(".nav-link");
@@ -73,7 +95,7 @@
 
     /* ---------- Efek mengetik ---------- */
     var typingEl = document.querySelector(".typing-text");
-    var phrases = ["Web Developer", "Game Developer", "Pelajar PPLG"];
+    var phrases = ["Pelajar PPLG", "Game Developer", "Web Developer"];
 
     if (typingEl) {
         if (reduceMotion) {
@@ -88,7 +110,7 @@
                 charIndex += deleting ? -1 : 1;
                 typingEl.textContent = current.substring(0, charIndex);
 
-                var delay = deleting ? 40 : 80;
+                var delay = deleting ? 40 : 85;
 
                 if (!deleting && charIndex === current.length) {
                     deleting = true;
@@ -100,11 +122,18 @@
                 }
                 setTimeout(tick, delay);
             };
-            tick();
+            setTimeout(tick, 900);
         }
     }
 
-    /* ---------- Reveal saat scroll (halus) ---------- */
+    /* ---------- Stagger otomatis untuk grid ---------- */
+    document.querySelectorAll("[data-stagger]").forEach(function (group) {
+        group.querySelectorAll(".reveal").forEach(function (el, i) {
+            el.style.setProperty("--i", i);
+        });
+    });
+
+    /* ---------- Reveal saat scroll ---------- */
     var revealEls = document.querySelectorAll(".reveal");
 
     if ("IntersectionObserver" in window && !reduceMotion) {
@@ -115,7 +144,7 @@
                     obs.unobserve(entry.target);
                 }
             });
-        }, { threshold: 0.12 });
+        }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
 
         revealEls.forEach(function (el) { reveal.observe(el); });
     } else {
