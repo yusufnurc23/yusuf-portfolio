@@ -54,7 +54,6 @@ button {
 }
 
 /* NAVBAR */
-
 .header {
     position: fixed;
     width: 100%;
@@ -123,7 +122,6 @@ button {
 }
 
 /* HERO */
-
 .hero {
     min-height: 100vh;
     display: flex;
@@ -285,7 +283,6 @@ button {
 }
 
 /* CODE CARD */
-
 .hero-visual {
     display: flex;
     justify-content: center;
@@ -420,7 +417,6 @@ button {
 }
 
 /* SECTION HEADING */
-
 .section-heading {
     text-align: center;
     margin-bottom: 65px;
@@ -440,7 +436,6 @@ button {
 }
 
 /* ABOUT */
-
 .about-section {
     background: var(--bg-secondary);
 }
@@ -533,7 +528,6 @@ button {
 }
 
 /* SKILLS */
-
 .skills-grid {
     display: grid;
     grid-template-columns: repeat(3,1fr);
@@ -579,7 +573,6 @@ button {
 }
 
 /* PROJECTS */
-
 .projects-section {
     background: var(--bg-secondary);
 }
@@ -702,7 +695,6 @@ button {
 }
 
 /* CONTACT */
-
 .contact-box {
     text-align: center;
     padding: 75px 30px;
@@ -761,7 +753,6 @@ button {
 }
 
 /* FOOTER */
-
 .footer {
     border-top: 1px solid var(--border);
     padding: 30px 0;
@@ -780,10 +771,10 @@ button {
 }
 
 /* SCROLL ANIMATION */
-
 .reveal {
-    opacity: 0;
-    transform: translateY(30px);
+    opacity: 1;
+    transform: translateY(0);
+    visibility: visible;
     transition: opacity 0.7s ease, transform 0.7s ease;
 }
 
@@ -793,9 +784,7 @@ button {
 }
 
 /* RESPONSIVE TABLET */
-
 @media (max-width: 900px) {
-
     .hero-content {
         gap: 30px;
     }
@@ -811,9 +800,7 @@ button {
 }
 
 /* RESPONSIVE MOBILE */
-
 @media (max-width: 650px) {
-
     .section {
         padding: 85px 0;
     }
@@ -938,7 +925,6 @@ button {
 }
 
 /* REDUCED MOTION */
-
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
