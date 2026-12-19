@@ -1,16 +1,19 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#142B4A">
 
-    <title>Yusuf Nur Cahyo | Portfolio</title>
-    <meta name="description" content="Personal portfolio Yusuf Nur Cahyo, aspiring web developer.">
+    <title>Yusuf Nur Cahyo | Web Developer</title>
+    <meta name="description" content="Portfolio Yusuf Nur Cahyo, pelajar PPLG yang sedang berkembang sebagai web developer.">
+
+    <!-- Aktifkan style animasi hanya jika JavaScript berjalan -->
+    <script>document.documentElement.classList.add('js');</script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -18,11 +21,11 @@
 <body>
 
     <!-- NAVBAR -->
-    <header class="header">
-        <nav class="navbar container">
-            <a href="#home" class="logo">YUSUF<span>.DEV</span></a>
+    <header class="header" id="header">
+        <nav class="navbar container" aria-label="Navigasi utama">
+            <a href="#home" class="logo" aria-label="Yusuf Nur Cahyo, kembali ke atas">Yusuf<span>.dev</span></a>
 
-            <button class="menu-toggle" id="menu-toggle" aria-label="Buka menu">
+            <button class="menu-toggle" id="menu-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="nav-menu">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -33,35 +36,29 @@
                 <li><a href="#about" class="nav-link">About</a></li>
                 <li><a href="#skills" class="nav-link">Skills</a></li>
                 <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#contact" class="nav-link contact-link">Contact Me</a></li>
+                <li><a href="#contact" class="nav-link contact-link">Contact</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
 
-        <!-- HERO SECTION -->
-        <section class="hero section" id="home">
-            <div class="hero-glow"></div>
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="container hero-grid">
 
-            <div class="container hero-content">
-
-                <div class="hero-text reveal">
-                    <div class="availability">
-                        <span class="status-dot"></span>
+                <div class="hero-text">
+                    <p class="availability">
+                        <span class="status-dot" aria-hidden="true"></span>
                         Available for opportunities
-                    </div>
+                    </p>
 
-                    <p class="hero-greeting">HELLO, I'M</p>
+                    <h1>Yusuf Nur Cahyo</h1>
 
-                    <h1>
-                        Yusuf Nur<br>
-                        <span>Cahyo.</span>
-                    </h1>
-
-                    <h2>
-                        I'm an <span class="typing-text"></span><span class="cursor">|</span>
-                    </h2>
+                    <p class="hero-role">
+                        <span class="role-static">Saya seorang</span>
+                        <span class="typing-text" aria-live="off"></span><span class="cursor" aria-hidden="true">|</span>
+                    </p>
 
                     <p class="hero-description">
                         Saya seorang pelajar yang memiliki ketertarikan
@@ -71,77 +68,63 @@
                     </p>
 
                     <div class="hero-buttons">
-                        <a href="#projects" class="btn btn-primary">
-                            Explore My Work <span>↗</span>
-                        </a>
-
-                        <a href="#contact" class="btn btn-outline">
-                            Contact Me
-                        </a>
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-outline">Contact Me</a>
                     </div>
 
                     <div class="social-links">
-                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-                        <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                     </div>
                 </div>
 
-                <div class="hero-visual reveal">
-                    <div class="profile-card">
-                        <div class="card-top">
-                            <span class="card-dot"></span>
-                            <span class="card-dot"></span>
-                            <span class="card-dot"></span>
+                <div class="hero-visual">
+                    <div class="code-card" aria-hidden="true">
+                        <div class="code-bar">
+                            <span></span><span></span><span></span>
                             <p>developer.js</p>
                         </div>
 
-                        <div class="code-content">
-                            <p><span class="purple">const</span> developer = {</p>
-                            <p class="indent">name: <span class="green">"Yusuf Nur Cahyo"</span>,</p>
-                            <p class="indent">role: <span class="green">"Web Developer"</span>,</p>
-                            <p class="indent">learning: <span class="green">"Everyday"</span>,</p>
-                            <p class="indent">passion: <span class="green">"Technology"</span></p>
-                            <p>};</p>
-                            <br>
-                            <p><span class="blue">console</span>.log(developer);</p>
-                            <p class="comment">// Building the future.</p>
-                        </div>
+                        <pre class="code-body"><code><span class="k">const</span> developer = {
+  name: <span class="s">"Yusuf Nur Cahyo"</span>,
+  role: <span class="s">"Web Developer"</span>,
+  learning: <span class="s">"Everyday"</span>,
+  passion: <span class="s">"Technology"</span>
+};
 
-                        <div class="floating-icon icon-one">{"</>"}</div>
-                        <div class="floating-icon icon-two">✦</div>
+<span class="k">console</span>.log(developer);
+<span class="c">// Building the future.</span></code></pre>
                     </div>
                 </div>
 
             </div>
-
-            <a href="#about" class="scroll-indicator">
-                <span></span> Scroll to explore
-            </a>
         </section>
 
-        <!-- ABOUT SECTION -->
-        <section class="section about-section" id="about">
+        <!-- ABOUT -->
+        <section class="section section-alt" id="about">
             <div class="container">
 
                 <div class="section-heading reveal">
-                    <p class="section-label">01 / ABOUT ME</p>
-                    <h2>Get to Know <span>Me.</span></h2>
+                    <h2>Tentang Saya</h2>
                     <p>Kenali lebih dekat tentang saya dan perjalanan saya di dunia teknologi.</p>
                 </div>
 
                 <div class="about-grid">
-                    <div class="about-image reveal">
-                        <div class="image-frame">
-                            <div class="image-placeholder">
-                                <span>YN</span>
-                                <p>YOUR PHOTO HERE</p>
-                            </div>
-                            <div class="image-decoration"></div>
+
+                    <div class="about-photo reveal">
+                        <div class="photo-frame">
+                            <span class="photo-initials" aria-hidden="true">YN</span>
+                            <!--
+                                FOTO PROFIL:
+                                Simpan foto Anda di assets/foto-profil.jpg (rasio 4:5 paling cocok).
+                                Jika file belum ada, inisial "YN" akan tampil sebagai pengganti.
+                            -->
+                            <img src="assets/foto-profil.jpg" alt="Foto Yusuf Nur Cahyo" loading="lazy" onerror="this.remove()">
                         </div>
                     </div>
 
                     <div class="about-content reveal">
-                        <h3>Passionate About Technology & Development</h3>
+                        <h3>Passionate About Technology &amp; Development</h3>
 
                         <p>
                             Halo! Saya Yusuf Nur Cahyo, seorang pelajar
@@ -157,112 +140,100 @@
                             kesempatan untuk belajar dan menjadi lebih baik.
                         </p>
 
-                        <div class="about-info">
+                        <dl class="about-info">
                             <div>
-                                <span class="info-label">Name</span>
-                                <strong>Yusuf Nur Cahyo</strong>
+                                <dt>Name</dt>
+                                <dd>Yusuf Nur Cahyo</dd>
                             </div>
-
                             <div>
-                                <span class="info-label">Education</span>
-                                <strong>SMK - PPLG</strong>
+                                <dt>Education</dt>
+                                <dd>SMK - PPLG</dd>
                             </div>
-
                             <div>
-                                <span class="info-label">Location</span>
-                                <strong>Jepara, Indonesia</strong>
+                                <dt>Location</dt>
+                                <dd>Jepara, Indonesia</dd>
                             </div>
-
                             <div>
-                                <span class="info-label">Interest</span>
-                                <strong>Web Development</strong>
+                                <dt>Interest</dt>
+                                <dd>Web Development</dd>
                             </div>
-                        </div>
+                        </dl>
 
-                        <a href="assets/cv.pdf" class="btn btn-primary" download>
-                            Download CV ↓
-                        </a>
+                        <a href="assets/cv.pdf" class="btn btn-primary" download>Download CV</a>
                     </div>
+
                 </div>
             </div>
         </section>
 
-        <!-- SKILLS SECTION -->
-        <section class="section skills-section" id="skills">
+        <!-- SKILLS -->
+        <section class="section" id="skills">
             <div class="container">
 
                 <div class="section-heading reveal">
-                    <p class="section-label">02 / MY SKILLS</p>
-                    <h2>My Technical <span>Skills.</span></h2>
+                    <h2>Technical Skills</h2>
                     <p>Teknologi yang sedang saya pelajari dan kembangkan.</p>
                 </div>
 
                 <div class="skills-grid">
 
-                    <div class="skill-card reveal">
-                        <div class="skill-icon">🌐</div>
-                        <h3>HTML</h3>
-                        <p>Website Structure</p>
-                        <span class="skill-tag">Frontend</span>
-                    </div>
+                    <article class="skill-group reveal">
+                        <h3>Frontend</h3>
+                        <ul>
+                            <li><strong>HTML</strong><span>Struktur website</span></li>
+                            <li><strong>CSS</strong><span>Styling &amp; layout web</span></li>
+                            <li><strong>JavaScript</strong><span>Website interaktif</span></li>
+                        </ul>
+                    </article>
 
-                    <div class="skill-card reveal">
-                        <div class="skill-icon">🎨</div>
-                        <h3>CSS</h3>
-                        <p>Web Styling & Layout</p>
-                        <span class="skill-tag">Frontend</span>
-                    </div>
+                    <article class="skill-group reveal">
+                        <h3>Backend &amp; Programming</h3>
+                        <ul>
+                            <li><strong>PHP</strong><span>Pemrograman sisi server</span></li>
+                            <li><strong>Laravel</strong><span>Framework PHP</span></li>
+                            <li><strong>Python</strong><span>Programming &amp; logika</span></li>
+                        </ul>
+                    </article>
 
-                    <div class="skill-card reveal">
-                        <div class="skill-icon">⚡</div>
-                        <h3>JavaScript</h3>
-                        <p>Interactive Website</p>
-                        <span class="skill-tag">Frontend</span>
-                    </div>
-
-                    <div class="skill-card reveal">
-                        <div class="skill-icon">🐘</div>
-                        <h3>PHP</h3>
-                        <p>Server-side Programming</p>
-                        <span class="skill-tag">Backend</span>
-                    </div>
-
-                    <div class="skill-card reveal">
-                        <div class="skill-icon">🐍</div>
-                        <h3>Python</h3>
-                        <p>Programming & Logic</p>
-                        <span class="skill-tag">Programming</span>
-                    </div>
-
-                    <div class="skill-card reveal">
-                        <div class="skill-icon">🗄️</div>
-                        <h3>MySQL</h3>
-                        <p>Database Management</p>
-                        <span class="skill-tag">Database</span>
-                    </div>
+                    <article class="skill-group reveal">
+                        <h3>Database &amp; Tools</h3>
+                        <ul>
+                            <li><strong>MySQL</strong><span>Manajemen database</span></li>
+                            <li><strong>Git &amp; GitHub</strong><span>Version control &amp; kolaborasi</span></li>
+                        </ul>
+                    </article>
 
                 </div>
             </div>
         </section>
 
-        <!-- PROJECTS SECTION -->
-        <section class="section projects-section" id="projects">
+        <!-- PROJECTS -->
+        <section class="section section-alt" id="projects">
             <div class="container">
 
                 <div class="section-heading reveal">
-                    <p class="section-label">03 / MY PROJECTS</p>
-                    <h2>Selected <span>Works.</span></h2>
+                    <h2>Selected Works</h2>
                     <p>Beberapa proyek yang pernah saya kerjakan dan kembangkan.</p>
                 </div>
 
                 <div class="projects-grid">
 
+                    <!--
+                        GAMBAR PROJECT:
+                        Tambahkan screenshot di dalam .project-preview, contoh:
+                        <img src="assets/mystery-detective.png" alt="Tampilan Mystery Detective" loading="lazy">
+                        Teks pengganti akan otomatis disembunyikan.
+
+                        LIVE DEMO:
+                        Ganti tombol Live Demo yang nonaktif dengan:
+                        <a href="URL-DEMO" class="btn btn-outline btn-sm" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                    -->
+
                     <article class="project-card reveal">
-                        <div class="project-preview preview-one">
-                            <div class="preview-content">
-                                <span>01</span>
-                                <h3>MYSTERY<br>DETECTIVE</h3>
-                                <p>GAME DEVELOPMENT</p>
+                        <div class="project-preview tone-1">
+                            <div class="preview-label">
+                                <span>Game Development</span>
+                                <strong>Mystery Detective</strong>
                             </div>
                         </div>
 
@@ -276,18 +247,18 @@
                                 Game investigasi misteri yang mengajak pemain
                                 menemukan petunjuk dan memecahkan teka-teki.
                             </p>
-                            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="project-link">
-                                View Project ↗
-                            </a>
+                            <div class="project-actions">
+                                <a class="btn btn-outline btn-sm is-disabled" aria-disabled="true" title="Link demo belum ditambahkan">Live Demo</a>
+                                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Source Code</a>
+                            </div>
                         </div>
                     </article>
 
                     <article class="project-card reveal">
-                        <div class="project-preview preview-two">
-                            <div class="preview-content">
-                                <span>02</span>
-                                <h3>NUMBER<br>ESCAPE 3D</h3>
-                                <p>3D GAME DEVELOPMENT</p>
+                        <div class="project-preview tone-2">
+                            <div class="preview-label">
+                                <span>3D Game Development</span>
+                                <strong>Number Escape 3D</strong>
                             </div>
                         </div>
 
@@ -301,18 +272,18 @@
                                 Game petualangan 3D dengan konsep puzzle
                                 matematika dan tantangan di setiap ruangan.
                             </p>
-                            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="project-link">
-                                View Project ↗
-                            </a>
+                            <div class="project-actions">
+                                <a class="btn btn-outline btn-sm is-disabled" aria-disabled="true" title="Link demo belum ditambahkan">Live Demo</a>
+                                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Source Code</a>
+                            </div>
                         </div>
                     </article>
 
                     <article class="project-card reveal">
-                        <div class="project-preview preview-three">
-                            <div class="preview-content">
-                                <span>03</span>
-                                <h3>SKY<br>TICKET</h3>
-                                <p>WEB DEVELOPMENT</p>
+                        <div class="project-preview tone-3">
+                            <div class="preview-label">
+                                <span>Web Development</span>
+                                <strong>SkyTicket</strong>
                             </div>
                         </div>
 
@@ -326,9 +297,10 @@
                                 Aplikasi pemesanan tiket pesawat berbasis web
                                 dengan sistem pengelolaan pengguna.
                             </p>
-                            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="project-link">
-                                View Project ↗
-                            </a>
+                            <div class="project-actions">
+                                <a class="btn btn-outline btn-sm is-disabled" aria-disabled="true" title="Link demo belum ditambahkan">Live Demo</a>
+                                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Source Code</a>
+                            </div>
                         </div>
                     </article>
 
@@ -336,30 +308,37 @@
             </div>
         </section>
 
-        <!-- CONTACT SECTION -->
-        <section class="section contact-section" id="contact">
-            <div class="container">
+        <!-- CONTACT -->
+        <section class="section" id="contact">
+            <div class="container contact-grid">
 
-                <div class="contact-box reveal">
-                    <p class="section-label">04 / CONTACT ME</p>
-
-                    <h2>Let's Build Something <span>Great.</span></h2>
-
+                <div class="contact-text reveal">
+                    <h2>Let's Build Something Great</h2>
                     <p>
                         Saya terbuka untuk belajar, berkolaborasi,
                         dan mendapatkan pengalaman baru di dunia teknologi.
                     </p>
-
-                    <a href="mailto:emailkamu@example.com" class="btn btn-primary">
-                        Send Me an Email ↗
-                    </a>
-
-                    <div class="contact-socials">
-                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
-                        <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
-                    </div>
+                    <a href="mailto:emailkamu@example.com" class="btn btn-primary">Send Me an Email</a>
                 </div>
+
+                <ul class="contact-list reveal">
+                    <li>
+                        <span>Email</span>
+                        <a href="mailto:emailkamu@example.com">emailkamu@example.com</a>
+                    </li>
+                    <li>
+                        <span>GitHub</span>
+                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">github.com</a>
+                    </li>
+                    <li>
+                        <span>LinkedIn</span>
+                        <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">linkedin.com</a>
+                    </li>
+                    <li>
+                        <span>Instagram</span>
+                        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">instagram.com</a>
+                    </li>
+                </ul>
 
             </div>
         </section>
@@ -369,11 +348,11 @@
     <!-- FOOTER -->
     <footer class="footer">
         <div class="container footer-content">
-            <a href="#home" class="logo">YUSUF<span>.DEV</span></a>
+            <a href="#home" class="logo">Yusuf<span>.dev</span></a>
 
-            <p>Designed & Built by Yusuf Nur Cahyo</p>
+            <p>Designed &amp; Built by Yusuf Nur Cahyo</p>
 
-            <p>© <span id="year"></span> All Rights Reserved.</p>
+            <p>&copy; <span id="year">2026</span> All Rights Reserved.</p>
         </div>
     </footer>
 
