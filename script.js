@@ -1,118 +1,124 @@
+/* ==========================================================
+   Yusuf Nur Cahyo, Portfolio
+   ========================================================== */
 
-// =====================================
-// YUSUF.DEV - PORTFOLIO JAVASCRIPT
-// =====================================
+(function () {
+    "use strict";
 
+    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-// 1. MOBILE NAVBAR
+    /* ---------- Tahun di footer ---------- */
+    var yearEl = document.getElementById("year");
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-const menuToggle = document.getElementById("menu-toggle");
-const navMenu = document.getElementById("nav-menu");
-const navLinks = document.querySelectorAll(".nav-link");
+    /* ---------- Menu mobile ---------- */
+    var toggle = document.getElementById("menu-toggle");
+    var menu = document.getElementById("nav-menu");
 
-menuToggle.addEventListener("click", () => {
-    navMenu.classList.toggle("open");
-});
+    function setMenu(open) {
+        if (!toggle || !menu) return;
+        menu.classList.toggle("open", open);
+        toggle.classList.toggle("open", open);
+        toggle.setAttribute("aria-expanded", String(open));
+        toggle.setAttribute("aria-label", open ? "Tutup menu" : "Buka menu");
+    }
 
-navLinks.forEach(link => {
-    link.addEventListener("click", () => {
-        navMenu.classList.remove("open");
-    });
-});
+    if (toggle && menu) {
+        toggle.addEventListener("click", function () {
+            setMenu(!menu.classList.contains("open"));
+        });
 
+        menu.querySelectorAll("a").forEach(function (link) {
+            link.addEventListener("click", function () { setMenu(false); });
+        });
 
-// 2. TYPING ANIMATION
+        document.addEventListener("keydown", function (e) {
+            if (e.key === "Escape") setMenu(false);
+        });
 
-const typingText = document.querySelector(".typing-text");
+        document.addEventListener("click", function (e) {
+            if (!menu.contains(e.target) && !toggle.contains(e.target)) setMenu(false);
+        });
 
-const roles = [
-    "Web Developer",
-    "Programmer",
-    "Tech Enthusiast"
-];
+        window.addEventListener("resize", function () {
+            if (window.innerWidth > 820) setMenu(false);
+        });
+    }
 
-let roleIndex = 0;
-let charIndex = 0;
-let deleting = false;
+    /* ---------- Garis bawah navbar saat scroll ---------- */
+    var header = document.getElementById("header");
+    function onScroll() {
+        if (header) header.classList.toggle("scrolled", window.scrollY > 8);
+    }
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
 
-function typeEffect() {
-    const currentRole = roles[roleIndex];
+    /* ---------- Menu aktif sesuai section ---------- */
+    var navLinks = document.querySelectorAll(".nav-link");
+    var sections = document.querySelectorAll("main section[id]");
 
-    if (deleting) {
-        charIndex--;
+    if ("IntersectionObserver" in window && sections.length) {
+        var spy = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (!entry.isIntersecting) return;
+                var id = entry.target.getAttribute("id");
+                navLinks.forEach(function (link) {
+                    link.classList.toggle("active", link.getAttribute("href") === "#" + id);
+                });
+            });
+        }, { rootMargin: "-45% 0px -50% 0px", threshold: 0 });
+
+        sections.forEach(function (section) { spy.observe(section); });
+    }
+
+    /* ---------- Efek mengetik ---------- */
+    var typingEl = document.querySelector(".typing-text");
+    var phrases = ["Web Developer", "Game Developer", "Pelajar PPLG"];
+
+    if (typingEl) {
+        if (reduceMotion) {
+            typingEl.textContent = phrases[0];
+        } else {
+            var phraseIndex = 0;
+            var charIndex = 0;
+            var deleting = false;
+
+            var tick = function () {
+                var current = phrases[phraseIndex];
+                charIndex += deleting ? -1 : 1;
+                typingEl.textContent = current.substring(0, charIndex);
+
+                var delay = deleting ? 40 : 80;
+
+                if (!deleting && charIndex === current.length) {
+                    deleting = true;
+                    delay = 1800;
+                } else if (deleting && charIndex === 0) {
+                    deleting = false;
+                    phraseIndex = (phraseIndex + 1) % phrases.length;
+                    delay = 400;
+                }
+                setTimeout(tick, delay);
+            };
+            tick();
+        }
+    }
+
+    /* ---------- Reveal saat scroll (halus) ---------- */
+    var revealEls = document.querySelectorAll(".reveal");
+
+    if ("IntersectionObserver" in window && !reduceMotion) {
+        var reveal = new IntersectionObserver(function (entries, obs) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("is-visible");
+                    obs.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+
+        revealEls.forEach(function (el) { reveal.observe(el); });
     } else {
-        charIndex++;
+        revealEls.forEach(function (el) { el.classList.add("is-visible"); });
     }
-
-    typingText.textContent = currentRole.substring(0, charIndex);
-
-    let speed = deleting ? 50 : 100;
-
-    if (!deleting && charIndex === currentRole.length) {
-        deleting = true;
-        speed = 1500;
-    } else if (deleting && charIndex === 0) {
-        deleting = false;
-        roleIndex = (roleIndex + 1) % roles.length;
-        speed = 500;
-    }
-
-    setTimeout(typeEffect, speed);
-}
-
-typeEffect();
-
-
-// 3. SCROLL REVEAL ANIMATION
-
-const revealElements = document.querySelectorAll(".reveal");
-
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add("show");
-            observer.unobserve(entry.target);
-        }
-    });
-}, {
-    threshold: 0.12
-});
-
-revealElements.forEach(element => {
-    observer.observe(element);
-});
-
-
-// 4. ACTIVE NAVIGATION
-
-const sections = document.querySelectorAll("main section[id]");
-
-window.addEventListener("scroll", () => {
-    let currentSection = "";
-
-    sections.forEach(section => {
-        const sectionTop = section.offsetTop - 150;
-        const sectionBottom = sectionTop + section.offsetHeight;
-
-        if (
-            window.scrollY >= sectionTop &&
-            window.scrollY < sectionBottom
-        ) {
-            currentSection = section.getAttribute("id");
-        }
-    });
-
-    navLinks.forEach(link => {
-        link.classList.remove("active");
-
-        if (link.getAttribute("href") === "#" + currentSection) {
-            link.classList.add("active");
-        }
-    });
-});
-
-
-// 5. AUTOMATIC COPYRIGHT YEAR
-
-document.getElementById("year").textContent =
-    new Date().getFullYear();
+})();
