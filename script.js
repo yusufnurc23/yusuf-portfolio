@@ -7,6 +7,28 @@
 
     var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+    /* ---------- Foto profil: coba beberapa lokasi/nama file ---------- */
+    var photo = document.querySelector(".photo-frame img[data-fallbacks]");
+
+    if (photo) {
+        var queue = photo.getAttribute("data-fallbacks").split(",");
+        var tried = [photo.getAttribute("src")];
+
+        var tryNext = function () {
+            if (queue.length) {
+                var next = queue.shift().trim();
+                tried.push(next);
+                photo.src = next;
+            } else {
+                console.warn("Foto profil tidak ditemukan. Sudah dicoba:\n" + tried.join("\n"));
+                photo.remove();
+            }
+        };
+
+        photo.addEventListener("error", tryNext);
+        if (photo.complete && photo.naturalWidth === 0) tryNext();
+    }
+
     /* ---------- Tahun di footer ---------- */
     var yearEl = document.getElementById("year");
     if (yearEl) yearEl.textContent = new Date().getFullYear();
